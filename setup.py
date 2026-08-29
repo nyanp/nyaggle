@@ -43,7 +43,7 @@ setup(
     ],
 
     extras_require={
-        'all': ['catboost>=0.17', 'lightgbm', 'xgboost', 'torch', 'mlflow']
+        'all': ['catboost>=0.17', 'lightgbm<=3.3.5', 'xgboost', 'torch', 'mlflow']
     },
 
     author='nyanp',
